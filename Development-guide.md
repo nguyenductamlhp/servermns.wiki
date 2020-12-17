@@ -29,5 +29,11 @@ sudo pip3 install -r requirements.txt
 ```
 Start odoo instance
 ```
-python3 odoo/odoo-bin -c config/dev.conf -d db_name -u base 
+python3 odoo/odoo-bin -c config/dev.conf -d db_name
 ```
+Upgrade module
+
+```
+python3 odoo/odoo-bin -c config/dev.conf -d db_name -u module_name
+```
+
